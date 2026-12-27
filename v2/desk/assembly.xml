@@ -74,7 +74,7 @@ The desk panel layout is approximate.
 
   <actuator>
     <position name="lifter_ctrl" joint="openarm_cell_lifter_joint" class="lifter"
-              kp="8000" kv="4000" ctrlrange="0 0.38"/>
+              kp="1000000" kv="8000" ctrlrange="0 0.38"/>
   </actuator>
 
   <!-- Keep the lifter actuator first, as in the Cell, so actuator indices match. -->

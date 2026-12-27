@@ -10,6 +10,7 @@
     "cell/task_scenes/peg_socket_cell_scene.xml",
     "cell/task_scenes/tool_cell_scene.xml",
     "cell/task_scenes/valve_cell_scene.xml",
+    "desk/desk.xml",
     "pedestal/pedestal.xml",
     "pedestal/task_scenes/articulated_scene.xml",
     "pedestal/task_scenes/balance_scene.xml",

@@ -29,6 +29,7 @@ The following paths are relative to the repository root.
 | Model | Position control | Direct arm torque |
 | --- | --- | --- |
 | V2 Cell | [cell.xml](v2/cell/cell.xml) | — |
+| V2 open-frame desk (380 mm lifter) | [desk.xml](v2/desk/desk.xml) | — |
 | V2 pedestal | [pedestal.xml](v2/pedestal/pedestal.xml) | [pedestal_effort.xml](v2/pedestal/pedestal_effort.xml) |
 | V2 standalone dual arm | [bimanual.xml](v2/bimanual/bimanual.xml) | — |
 | V1 pedestal | [pedestal.xml](v1/pedestal/pedestal.xml) | [pedestal_effort.xml](v1/pedestal/pedestal_effort.xml) |

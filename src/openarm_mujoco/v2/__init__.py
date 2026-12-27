@@ -89,6 +89,11 @@ def openarm_demo_xml() -> str:
     return asset_path("cell/task_scenes/demo.xml")
 
 
+def openarm_desk_xml() -> str:
+    """Return the XML path for OpenArm on the open-frame desk station."""
+    return asset_path("desk/desk.xml")
+
+
 def openarm_pedestal_xml() -> str:
     """Return the XML path with pedestal."""
     return asset_path("pedestal/pedestal.xml")
